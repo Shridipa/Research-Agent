@@ -1,0 +1,29 @@
+[project]
+name = "multi_agent_research_assistant"
+version = "0.1.0"
+description = "A Multi-Agent AI Research Assistant using OpenAI Agents SDK, Olostep, and Reflex."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai",
+    "olostep",
+    "reflex",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    "sqlalchemy",
+    "alembic",
+    "weasyprint",
+    "markdown",
+    "rich",
+    "httpx",
+    "asyncio",
+    "uvicorn",
+    "fastapi",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+]
